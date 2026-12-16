@@ -1,4 +1,43 @@
 [
+    {
+    "title": "Harper's Bazaar Türkiye",
+    "date": "October 2026",
+    "sortDate": "2026-10",
+    "images": [
+      "harpersbazaar_260930_1.jpg",
+      "harpersbazaar_260930_2.jpg",
+      "harpersbazaar_260930_3.jpg",
+      "harpersbazaar_260930_4.jpg",
+      "harpersbazaar_260930_5.jpg",
+    ],
+    "id": "harpersbazaar-260930"
+  },
+      {
+    "title": "Harper's Bazaar Türkiye",
+    "date": "November 2026",
+    "sortDate": "2026-11",
+    "images": [
+      "harpersbazaar_261019_1.jpg",
+      "harpersbazaar_261019_2.jpg",
+      "harpersbazaar_261019_3.jpg",
+      "harpersbazaar_261019_4.jpg",
+      "harpersbazaar_261019_5.jpg",
+      "harpersbazaar_261019_6.jpg",
+      "harpersbazaar_261019_7.jpg",
+      "harpersbazaar_261019_8.jpg",
+      "harpersbazaar_261019_9.jpg",
+      "harpersbazaar_261019_10.jpg",
+      "harpersbazaar_261019_11.jpg",
+      "harpersbazaar_261019_12.jpg",
+      "harpersbazaar_261019_13.jpg",
+      "harpersbazaar_261019_14.jpg",
+      "harpersbazaar_261019_15.jpg",
+      "harpersbazaar_261019_16.jpg",
+      "harpersbazaar_261019_17.jpg",
+      "harpersbazaar_261019_18.jpg",
+    ],
+    "id": "harpersbazaar-261019"
+  },
   {
     "title": "Vogue Türkiye",
     "date": "March 2026",
@@ -56,6 +95,7 @@
       "lofficiel_250130_layout_1.jpg",
       "lofficiel_250130_layout_4.jpg",
       "lofficiel_250130_layout_5.jpg"
+      "lofficiel_250130_06891.jpg"
     ],
     "id": "lofficiel-250130"
   },
