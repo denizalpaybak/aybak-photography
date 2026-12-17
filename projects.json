@@ -101,3 +101,122 @@
   },
   {
     "title": "L'Officiel Türkiye",
+    "date": "November cover 2024",
+    "sortDate": "2024-11",
+    "images": [
+      "lofficiel_241106_cover.jpg"
+    ],
+    "id": "lofficiel-241106-cover"
+  },
+  {
+    "title": "L'Officiel Türkiye",
+    "date": "November 2024",
+    "sortDate": "2024-11",
+    "images": [
+      "lofficiel_241106_0131_retouched.jpg",
+      "lofficiel_241106_0376.jpg",
+      "lofficiel_241106_0928.jpg"
+    ],
+    "id": "lofficiel-241106"
+  },
+  {
+    "title": "Bee Goddess",
+    "date": "Fall/Winter 2024",
+    "sortDate": "2024-09",
+    "images": [
+      "beegoddess_full_1.jpg",
+      "beegoddess_full_2.jpg"
+    ],
+    "id": "beegoddess-fw24"
+  },
+  {
+    "title": "L'Officiel Türkiye",
+    "date": "February 2026",
+    "sortDate": "2026-02",
+    "images": [
+      "lofficiel_260116_0984.jpg",
+      "lofficiel_260116_1608.jpg"
+    ],
+    "id": "lofficiel-260116"
+  },
+  {
+    "title": "MANC",
+    "date": "Resort 2024",
+    "sortDate": "2024-05",
+    "images": [
+      "manc_231124_01.jpg"
+    ],
+    "id": "manc-231124"
+  },
+  {
+    "title": "Mudo Home",
+    "date": "Fall/Winter 2024",
+    "sortDate": "2024-09",
+    "images": [
+      "mudo_home_1.jpg",
+      "mudo_home_5.jpg"
+    ],
+    "id": "mudo-home-fw24"
+  },
+  {
+    "title": "L'Officiel Türkiye x Morlin Bron",
+    "date": "January 2026",
+    "sortDate": "2026-01",
+    "images": [
+      "lofficiel_251213_1647_retouched_3.jpg",
+      "lofficiel_251213_1900_ig.jpg"
+    ],
+    "coverOverride": "lofficiel_251213_1647_retouched_3.jpg",
+    "id": "lofficiel-251213-cover"
+  },
+  {
+    "title": "Vakko",
+    "date": "Fall/Winter 2024",
+    "sortDate": "2024-09",
+    "images": [
+      "vakko_2.jpg",
+      "vakko_3.jpg",
+      "vakko_5.jpg"
+    ],
+    "id": "vakko-fw24"
+  },
+  {
+    "title": "Q-P Magazine",
+    "date": "June 2025",
+    "sortDate": "2025-06",
+    "images": [
+      "qp_250421_01.jpg"
+    ],
+    "id": "qp-250421"
+  },
+  {
+    "title": "ELLE Türkiye",
+    "date": "October 2025",
+    "sortDate": "2025-10",
+    "images": [
+      "elle_250919_01.jpg",
+      "elle_250919_02.jpg",
+      "elle_250919_03.jpg",
+      "elle_250919_04.jpg",
+      "elle_250919_05.jpg"
+    ],
+    "id": "elle-250919"
+  },
+  {
+    "title": "Work-in-Progress",
+    "date": "2023 - 2026",
+    "sortDate": "2023-01",
+    "images": [
+      "denizalp_aybak_01.jpg",
+      "denizalp_aybak_02.jpg",
+      "denizalp_aybak_03.jpg",
+      "denizalp_aybak_04.jpg",
+      "denizalp_aybak_05.jpg",
+      "denizalp_aybak_06.jpg",
+      "denizalp_aybak_07.jpg",
+      "denizalp_aybak_08.jpg",
+      "denizalp_aybak_09.jpg"
+    ],
+    "id": "work-in-progress"
+  }
+]
