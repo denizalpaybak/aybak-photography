@@ -36,6 +36,9 @@
       "harpersbazaar_261019_17.jpg",
       "harpersbazaar_261019_18.jpg"
     ],
+    "excludePreview": [
+      "harpersbazaar_261019_8.jpg"
+    ],
     "id": "harpersbazaar-261019"
   },
   {
